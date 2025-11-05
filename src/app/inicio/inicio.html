@@ -1,0 +1,17 @@
+<p class="text-center mt-3">Total de produtos: {{ produtos.length }}</p>
+
+<div class="container mt-4">
+  <div class="row justify-content-center">
+    @for (prod of produtos; track prod.id) {
+      <div class="col-10 col-sm-6 col-md-4 col-lg-3 mb-3">
+        <div class="border rounded p-3 text-center shadow-sm bg-light">
+          <p><strong>{{ prod.nome }}</strong></p>
+          <p>{{ prod.marca }}</p>
+          <p class="fw-bold text-success">R${{ prod.preco }}</p>
+          <p class="text-muted">{{ prod.quantidade }} unidades</p>
+          <p class="small text-secondary">ID: {{ prod.id }}</p>
+        </div>
+      </div>
+    }
+  </div>
+</div>

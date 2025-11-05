@@ -10,11 +10,11 @@ export class LojaService {
   private APIURL = 'http://localhost:3000'
   private http = inject(HttpClient)
 
-  obterProdutos(): Observable<Produto[]> {
+  getProdutos(): Observable<Produto[]> {
     return this.http.get<Produto[]>(`${this.APIURL}/produtos`)
   }
 
-  obterProdutoPorId(id: number): Observable<Produto> {
+  getProdutoByID(id: number): Observable<Produto> {
     return this.http.get<Produto>(`${this.APIURL}/produtos/${id}`)
   }
 }
